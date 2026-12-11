@@ -1,4 +1,4 @@
-# 10E Robot
+# 10E Robot Design Decisions
 
 ![Rendered front three-quarter view of the 10E robot](img/render-front-quarter.png)
 
