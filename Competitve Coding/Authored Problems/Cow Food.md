@@ -1,6 +1,6 @@
 # Cow Food
 
-*Author: Siddharth*
+*Author: Siddharth Das*
 
 **Source:** Tesla STEM High School Coding Club (September 2026)
 
