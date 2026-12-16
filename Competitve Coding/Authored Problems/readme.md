@@ -1,6 +1,6 @@
 # Authored Problems
  
-Original competitive programming problems written by Siddharth, in a USACO-style format. Each file has the problem statement, input and output formats, constraints and, where available, sample cases.
+I have authored the following problems for competitive programming. I've added them in a USACO-style format. Each file has the problem statement, input and output formats, constraints and, where available, sample cases.
  
 | Problem | Source |
 |---------|--------|
