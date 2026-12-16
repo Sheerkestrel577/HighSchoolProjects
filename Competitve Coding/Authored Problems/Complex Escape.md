@@ -1,6 +1,6 @@
 # Complex Escape
 
-*Author: Siddharth*
+*Author: Siddharth Das*
 
 **Source:** Tesla STEM High School Competitive Coding Club (November 2026)
 
