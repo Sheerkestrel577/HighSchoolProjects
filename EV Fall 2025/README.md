@@ -3,7 +3,9 @@
 A from-scratch electric vehicle built for the Science Olympiad **Electric Vehicle** event, designed in CAD and built without a kit. Competed for Team Eclipse, Tesla STEM High School.
 
 <!-- Replace with the file name of your main photo of the finished vehicle -->
-![Finished electric vehicle](vehicle.jpg)
+![Finished electric vehicle front view](ev-final-fronview.jpg) ![Finished electric vehicle topdown view](ev-final-topdownview.jpg)
+
+
 
 ## Results
 
@@ -29,7 +31,7 @@ The expected solution was a vehicle that drives a smooth curve through the gate.
 - **9-axis IMU** for tracking heading and cross-checking position.
 
 <!-- Replace with the file name of your CAD screenshot -->
-![CAD model](cad.png)
+![CAD model](ev-cad.png)
 
 ## Electronics and control
 
