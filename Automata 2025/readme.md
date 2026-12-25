@@ -14,7 +14,11 @@ A walking machine I designed and built for my 9th-grade project-based engineerin
 
 ## Design process
 
-I modeled the whole machine in Fusion 360 before building anything, then ran a motion study on the full assembly to watch how the legs move through one step cycle.
+I modeled the whole machine in Fusion 360 before building anything.
+
+![Automata in fusion](Fusion360-Automata screenshot.jpeg)
+
+Then, I ran a motion study on the full assembly to watch how the legs move through one step cycle.
 
 <img src="cad_motion_study.gif" width="50%" alt="CAD motion study">
 
@@ -24,7 +28,7 @@ To understand the motion, I modeled how [the foot's height] changes over one ful
 
 Here x is the crank angle. The curve traces one smooth rise and fall of about ±1.24 [units] per turn, which is the rhythm of a single step. (Since cos(θ − 31π) = −cos θ, this simplifies to y = −1.24·cos x°.)
 
-![Motion graph](motion-graph.jpg)
+<img src="Automata-2.jpeg" width="50%" alt="Motion graph">
 
 ## First motion test
 
