@@ -30,8 +30,7 @@ The expected solution was a vehicle that drives a smooth curve through the gate.
 - **Wheel encoders** on both powered wheels for odometry (measuring how far each wheel has traveled).
 - **9-axis IMU** for tracking heading and cross-checking position.
 
-<!-- Replace with the file name of your CAD screenshot -->
-![CAD model](ev-cad.png)
+<img src="ev-cad.png" width="50%" alt="CAD model">
 
 ## Electronics and control
 
@@ -48,7 +47,7 @@ Gyroscopes drift over time, so the measured heading slowly wanders even when the
 
 I designed and 3D printed a **test rig** that spins the IMU around its z-axis (the only axis the vehicle uses) in repeatable, predictable patterns. Because the rig's motion was known exactly, I could measure the drift and tune a compensator for it before putting the IMU on the vehicle. After tuning with the rig, the car made consistent 90° turns.
 
-![IMU drift test rig](testbed.jpg)
+<img src="testbed.jpg" width="50%" alt="IMU drift test rig">
 
 ## Iterations and debugging
 
