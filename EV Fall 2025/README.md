@@ -59,9 +59,7 @@ I traced most of these issues to **loose breadboard connections**.
 
 **Version 2** was rebuilt with brushed DC motors, an Arduino UNO and QWIIC connectors instead of breadboard wiring. The errors went away almost immediately.
 
-<!-- Optional: add before/after photos -->
-<!-- ![Version 1](v1.jpg) -->
-<!-- ![Version 2](v2.jpg) -->
+[![EV test run video](https://img.youtube.com/vi/Ye3jRsMl1h0/hqdefault.jpg)](https://youtube.com/shorts/Ye3jRsMl1h0)
 
 ## What I learned
 
